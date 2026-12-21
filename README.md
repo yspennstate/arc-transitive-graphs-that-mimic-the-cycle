@@ -1,5 +1,7 @@
 # Arc-transitive graphs that mimic the cycle
 
+The paper: [arc_transitive_cycle.pdf](paper/arc_transitive_cycle.pdf)
+
 Companion material for the paper of the same title (Y. Shmalo, September 2026), which answers Open Problem 7.27
 of Aldous and Fill, *Reversible Markov Chains and Random Walks on Graphs*: over arc-transitive graphs other than
 the cycles, the maximal mean commute time need not be O(n log n), the relaxation time need not be O(n), and the
