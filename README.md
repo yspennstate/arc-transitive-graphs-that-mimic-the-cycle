@@ -1,7 +1,5 @@
 # Arc-transitive graphs that mimic the cycle
 
-Zenodo: [10.13140/rg.2.2.27756.53128](https://doi.org/10.13140/rg.2.2.27756.53128)
-
 Zenodo: [doi:10.5281/zenodo.23329728](https://doi.org/10.5281/zenodo.23329728) (all versions).
 
 The paper: [arc_transitive_cycle.pdf](paper/arc_transitive_cycle.pdf)
